@@ -113,6 +113,8 @@ fun ScreenInstituicaoGeral(
                     .fillMaxSize()
                     .padding(24.dp)
                     .verticalScroll(rememberScrollState())
+
+
             ) {
 
                 Image(
@@ -152,10 +154,18 @@ fun ScreenInstituicaoGeral(
                         isInteractive = false,
                         modifier = Modifier
                             .align(Alignment.Center)
-                            .size(width = 35.dp, height = 25.dp)
-                            .offset(y = -35.dp, x = 50.dp)
+                            .size(width = 40.dp, height = 25.dp)
+                            .offset(y = -35.dp, x = 130.dp)
 
-                    ){}
+                    ){
+                        Image(
+                            painterResource(id = R.drawable.more_info),
+                            contentDescription = "mais informacoes",
+                            modifier = Modifier
+                                .align(Alignment.Center)
+                                .size(20.dp)
+                        )
+                    }
 
                     Text(
                         text = "SENAI Jandira",
@@ -182,16 +192,101 @@ fun ScreenInstituicaoGeral(
                         iconRes = R.drawable.check,
                         iconDescription = "check",
                         onClick = {},
-                        size = 14.dp,
-                        greenCircleSize = 10.dp,
-                        iconSize = 6.7.dp,
+                        size = 17.dp,
+                        greenCircleSize = 12.dp,
+                        iconSize = 8.dp,
                         glassOpacity = 1.9f,
                         centerFill = 0.12f,
                         edgeFill = 0.15f,
                         isInteractive = false,
                         modifier = Modifier
                             .align(Alignment.TopEnd)
-                            .offset(x = -115.dp, y = 12.dp)
+                            .offset(x = -107.dp, y = 15.dp)
+
+                    )
+                    LiquidGlassIconButton(
+                        engine = engine,
+                        iconRes = R.drawable.location,
+                        iconDescription = "check",
+                        onClick = {},
+                        size = 17.dp,
+                        greenCircleSize = 12.dp,
+                        iconSize = 30.dp,
+                        glassOpacity = 1.9f,
+                        centerFill = 0.12f,
+                        edgeFill = 0.15f,
+                        isInteractive = false,
+                        modifier = Modifier
+                            .align(Alignment.BottomStart)
+                            .offset(x = 13.dp, y = -20.dp)
+
+                    )
+                    Text(
+                        text = "Jandira/SP",
+                        fontFamily = AliceFontFamily,
+                        fontWeight = FontWeight.ExtraBold,
+                        color = Color(0xFF5C6754),
+                        fontSize = 10.sp,
+                        modifier = Modifier
+                            .align(Alignment.BottomStart)
+                            .offset(x = 35.dp, y = -17.dp)
+
+                    )
+                    LiquidGlassIconButton(
+                        engine = engine,
+                        iconRes = R.drawable.letter,
+                        iconDescription = "check",
+                        onClick = {},
+                        size = 17.dp,
+                        greenCircleSize = 12.dp,
+                        iconSize = 50.dp,
+                        glassOpacity = 1.9f,
+                        centerFill = 0.12f,
+                        edgeFill = 0.15f,
+                        isInteractive = false,
+                        modifier = Modifier
+                            .align(Alignment.BottomStart)
+                            .offset(x = 100.dp, y = -20.dp)
+
+                    )
+                    Text(
+                        text = "senai@gmail.com",
+                        fontFamily = AliceFontFamily,
+                        fontWeight = FontWeight.ExtraBold,
+                        color = Color(0xFF5C6754),
+                        fontSize = 10.sp,
+                        modifier = Modifier
+                            .align(Alignment.BottomStart)
+                            .offset(x = 123.dp, y = -17.dp)
+
+                    )
+                    LiquidGlassIconButton(
+                        engine = engine,
+                        iconRes = R.drawable.phone,
+                        iconDescription = "check",
+                        onClick = {},
+                        size = 17.dp,
+                        greenCircleSize = 12.dp,
+                        iconSize = 50.dp,
+                        glassOpacity = 1.9f,
+                        centerFill = 0.12f,
+                        edgeFill = 0.15f,
+                        isInteractive = false,
+                        modifier = Modifier
+                            .align(Alignment.BottomStart)
+                            .offset(x = 225.dp, y = -20.dp)
+
+                    )
+                    Text(
+                        text = "4002-8922",
+                        fontFamily = AliceFontFamily,
+                        fontWeight = FontWeight.ExtraBold,
+                        color = Color(0xFF5C6754),
+                        fontSize = 11.sp,
+                        modifier = Modifier
+                            .align(Alignment.BottomStart)
+                            .offset(x = 245.dp, y = -17.dp)
+
                     )
                 }
 
@@ -218,6 +313,10 @@ fun ScreenInstituicaoGeral(
                             .size(52.dp)
                     )
                 }
+
+                Text(
+                    text = "Sua parte"
+                )
             }
         }
     }
